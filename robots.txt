@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bala09777.github.io/sitemap.xml
